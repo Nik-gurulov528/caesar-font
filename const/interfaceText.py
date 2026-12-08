@@ -1,0 +1,1 @@
+interface = {"English": ["", "Choose language, with which you work", "Enter your text here"]}
